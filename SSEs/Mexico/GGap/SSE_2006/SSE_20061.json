@@ -1,0 +1,9 @@
+{
+	"Info": "The 2006 Guerrero Gap SSE event ... dates etc.", 
+	"name": "SSE_2006", 
+	"stats_file": "stationsLL_2006.csv", 
+	"U_file": "U.csv",
+	"NE_direction": false,
+	"Z_positive": false,
+	"T_file": "Tractions_SSE2006_Radiguet_x_subfaults_areas.txt"
+}
