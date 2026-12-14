@@ -2,7 +2,11 @@
 """
 Created on Mon Mar 20 17:18:09 2023
 
+Modified: Jan-Jun 2026
+
 @author: Francisco Romero
+
+@New developer: Rodrigo Gonzaga
 """
 
 import os
@@ -80,7 +84,7 @@ slip_map = Test_analysis.Theta_p_proj
 #
 Test_analysis.Fault.Plot_Data(
     np.linalg.norm(slip_map.reshape(-1,2), axis=1),
-    legend_label="MAP"
+    legend_label="Slip Magnitude (m)"
 )
     
 
@@ -99,6 +103,7 @@ Test_analysis.PlotLogpost()
 
 #%%
 Test_analysis.PlotSlipMapGPS(estimator="median")#map_mcmc, median
+Test_analysis.PlotSlipMapGPS(estimator="map_mcmc")#map_mcmc, median
 
 #%%
 
@@ -109,7 +114,7 @@ Test_analysis.Fault.Plot_Data(
 #%%
 #Mw Posterior
 Test_analysis.PlotMwPosterior(
-    estimator="map_mcmc", threshold=0.155,mu=32e9)
+    estimator="map_mcmc", threshold=0.155,mu=32e9) #0.155
 #%%
 Test_analysis.PlotCV(gps_mode='guerrero')
 
@@ -264,6 +269,38 @@ print(np.max(np.abs(Test_analysis.Event.T)))
 print(np.linalg.norm(Test_analysis.Event.T))
 
 print(np.max(np.abs(Test_analysis.Event.U)))
+
+#%%
+
+#import pandas as pd
+#import numpy as np
+
+#A_old = 411.31969e6
+#A_new = 107.20531599e6
+
+#delta_Mw = (2/3) * np.log10(A_new / A_old)
+
+#print(f"Corrección aplicada: {delta_Mw:.6f}")
+
+#for i in range(1, 7):
+
+#    archivo_original = f"Mw_Oaxaca_{i}.csv"
+#    archivo_corregido = f"Mw_Oaxaca_{i}_corregido.csv"
+
+#    df = pd.read_csv(archivo_original)
+
+#    df["Mw"] = df["Mw"] + delta_Mw
+
+#    df.to_csv(
+ #       archivo_corregido,
+#        index=False
+  #  )
+
+  #  print(
+   #     f"Ventana {i}: "
+   #     f"original = {df['Mw'].median() - delta_Mw:.4f}, "
+   #     f"corregida = {df['Mw'].median():.4f}"
+   # )
 
 #%%
 """
