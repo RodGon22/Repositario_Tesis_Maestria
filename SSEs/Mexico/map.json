@@ -1,0 +1,6 @@
+{
+	"Info": "Map of Mexico, with political division of all 32 states.  Shaply file.", 
+	"fnam": "00ent.shp", 
+	"OtherFiles": "00ent.shx", 
+	"crs": "epsg:6372"
+}
