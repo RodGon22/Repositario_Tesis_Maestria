@@ -1,0 +1,14 @@
+{
+	"Info": "Gerrero gap fault.  Subfalut prepared by ..., date etc.", 
+	"name": "GGap", 
+	"shape": [18, 18], 
+	"rot_ang": -21.018, 
+	"sfsize": [20.563905505456397, 20.002022023921285], 
+	"coor": "sfcoor.csv", 
+	"crs": "epsg:6369",
+	"Z_positive": false,
+	"W": "W_m.csv",
+	"contour_levels": [10,20,30,40,50,60,70,80,90,100],
+	"plt_area_long": [-102, -97],
+	"plt_area_lati": [  15,  20.5]
+}
