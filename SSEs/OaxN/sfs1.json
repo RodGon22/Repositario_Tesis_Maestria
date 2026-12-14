@@ -1,0 +1,14 @@
+{
+	"Info": "Oaxaca New fault.  Subfalut prepared by ..., date etc.", 
+	"name": "OaxN", 
+	"shape": [31, 51], 
+	"rot_ang": -21.018, 
+	"sfsize": [10.354,10.354], 
+	"coor": "sfcoor.csv", 
+	"crs": "epsg:6369",
+	"Z_positive": false,
+	"W": "W_m.csv",
+	"contour_levels": [10,20,30,40,50,60,70,80,90,100],
+	"plt_area_long": [-101,-93.5],
+	"plt_area_lati": [14.5, 20]
+}
